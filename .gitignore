@@ -1,0 +1,16 @@
+# 运行产物
+gpu-load.log
+gpu-load.err.log
+gpu-load.pid
+
+# Python
+__pycache__/
+*.pyc
+
+# 编辑器
+.vscode/
+.idea/
+
+# 系统
+Thumbs.db
+desktop.ini
